@@ -1,0 +1,1 @@
+"""LitMind shared application services."""

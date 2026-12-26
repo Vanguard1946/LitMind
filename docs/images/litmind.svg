@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="196" viewBox="0 0 1200 196" role="img" aria-labelledby="title">
+  <title id="title">LitMind · 个人文献库</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="0">
+      <stop stop-color="#0e3c35"/>
+      <stop offset="1" stop-color="#195c50"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop offset=".32" stop-color="#000"/>
+      <stop offset=".58" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="mountains"><rect x="370" width="840" height="196" fill="url(#fade)"/></mask>
+    <clipPath id="frame"><rect width="1200" height="196" rx="20"/></clipPath>
+    <path id="ridge0" d="M420 138 Q511 109 532 115 L570 101 600 108 668 66 705 80 736 55 763 58 811 28 875 69 911 63 945 89 1010 62 1070 68 1120 35 1220 89"/>
+    <path id="ridge1" d="M388 120 Q484 83 565 120 T709 104 Q782 64 866 108 T1034 93 Q1126 53 1230 97"/>
+    <path id="ridge2" d="M430 110 Q519 85 624 139 T841 142 Q937 96 1012 130 T1225 103"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="196" fill="url(#sky)"/>
+    <circle cx="987" cy="67" r="41" fill="#efb465"/>
+    <g mask="url(#mountains)">
+    <path fill="#114c44" d="M420 138 Q511 109 532 115 L570 101 600 108 668 66 705 80 736 55 763 58 811 28 875 69 911 63 945 89 1010 62 1070 68 1120 35 1220 89 V220 H380Z"/>
+    <g stroke="#4b9286" stroke-width="1.1" fill="none" opacity=".68">
+      <use xlink:href="#ridge0" y="0"/>
+      <use xlink:href="#ridge0" y="5"/>
+      <use xlink:href="#ridge0" y="10"/>
+      <use xlink:href="#ridge0" y="15"/>
+      <use xlink:href="#ridge0" y="20"/>
+      <use xlink:href="#ridge0" y="25"/>
+      <use xlink:href="#ridge0" y="30"/>
+      <use xlink:href="#ridge0" y="35"/>
+      <use xlink:href="#ridge0" y="40"/>
+      <use xlink:href="#ridge0" y="45"/>
+      <use xlink:href="#ridge0" y="50"/>
+      <use xlink:href="#ridge0" y="55"/>
+      <use xlink:href="#ridge0" y="60"/>
+      <use xlink:href="#ridge0" y="65"/>
+      <use xlink:href="#ridge0" y="70"/>
+    </g>
+    <path fill="#10433d" d="M388 120 Q484 83 565 120 T709 104 Q782 64 866 108 T1034 93 Q1126 53 1230 97 V220 H380Z"/>
+    <g stroke="#73b5a3" stroke-width="1.1" fill="none" opacity=".68">
+      <use xlink:href="#ridge1" y="0"/>
+      <use xlink:href="#ridge1" y="5"/>
+      <use xlink:href="#ridge1" y="10"/>
+      <use xlink:href="#ridge1" y="15"/>
+      <use xlink:href="#ridge1" y="20"/>
+      <use xlink:href="#ridge1" y="25"/>
+      <use xlink:href="#ridge1" y="30"/>
+      <use xlink:href="#ridge1" y="35"/>
+      <use xlink:href="#ridge1" y="40"/>
+      <use xlink:href="#ridge1" y="45"/>
+      <use xlink:href="#ridge1" y="50"/>
+      <use xlink:href="#ridge1" y="55"/>
+      <use xlink:href="#ridge1" y="60"/>
+      <use xlink:href="#ridge1" y="65"/>
+      <use xlink:href="#ridge1" y="70"/>
+      <use xlink:href="#ridge1" y="75"/>
+      <use xlink:href="#ridge1" y="80"/>
+    </g>
+    <path fill="#0b3c36" d="M430 110 Q519 85 624 139 T841 142 Q937 96 1012 130 T1225 103 V220 H380Z"/>
+    <g stroke="#a9d8bd" stroke-width="1.1" fill="none" opacity=".68">
+      <use xlink:href="#ridge2" y="0"/>
+      <use xlink:href="#ridge2" y="5"/>
+      <use xlink:href="#ridge2" y="10"/>
+      <use xlink:href="#ridge2" y="15"/>
+      <use xlink:href="#ridge2" y="20"/>
+      <use xlink:href="#ridge2" y="25"/>
+      <use xlink:href="#ridge2" y="30"/>
+      <use xlink:href="#ridge2" y="35"/>
+      <use xlink:href="#ridge2" y="40"/>
+      <use xlink:href="#ridge2" y="45"/>
+      <use xlink:href="#ridge2" y="50"/>
+      <use xlink:href="#ridge2" y="55"/>
+      <use xlink:href="#ridge2" y="60"/>
+      <use xlink:href="#ridge2" y="65"/>
+      <use xlink:href="#ridge2" y="70"/>
+      <use xlink:href="#ridge2" y="75"/>
+      <use xlink:href="#ridge2" y="80"/>
+      <use xlink:href="#ridge2" y="85"/>
+      <use xlink:href="#ridge2" y="90"/>
+      <use xlink:href="#ridge2" y="95"/>
+    </g>
+    </g>
+    <g transform="translate(60 58) scale(2.5)">
+      <path fill="#fffcf2" d="M2 5q12 1 15 7v20Q13 26 2 25Z"/>
+      <path fill="#98d6be" d="M34 5Q22 6 19 12v20q4-6 15-7Z"/>
+      <path fill="#efb465" d="M18 11Q11 5 19 0q6 5-1 11Z"/>
+    </g>
+    <text x="169" y="121" fill="#fffdf4" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="74" textLength="285" lengthAdjust="spacingAndGlyphs" letter-spacing="-2">LitMind</text>
+    <path stroke="#7db9a3" d="M488 72v50"/>
+    <text x="519" y="108" fill="#edf7ef" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="29" letter-spacing="4">个人文献库</text>
+  </g>
+</svg>
